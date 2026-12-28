@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Account - Practice Shop</title>
+</head>
+<body>
+  <h1>Account</h1>
+
+  <p><label for="display-name">Display name</label> <input id="display-name" type="text" value="Sam"></p>
+  <button id="save">Save changes</button>
+  <p id="status"></p>
+
+  <p><a href="terms.html" target="_blank">Terms of service</a></p>
+
+  <h2>Support</h2>
+  <iframe id="support" src="support.html" title="Support chat" width="420" height="160"></iframe>
+
+  <script>
+    document.getElementById("save").addEventListener("click", () => {
+      alert("Your changes have been saved.");
+      document.getElementById("status").textContent = "Saved";
+    });
+  </script>
+</body>
+</html>

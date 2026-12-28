@@ -1,0 +1,9 @@
+{
+  "name": "recording-tracing-and-visual-testing",
+  "version": "1.0.0",
+  "private": true,
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "@types/node": "26.6.12"
+  }
+}

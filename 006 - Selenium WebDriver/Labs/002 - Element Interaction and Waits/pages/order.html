@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Order - Practice Shop</title>
+  <style>
+    .menu { position: relative; display: inline-block; }
+    .menu-items { display: none; position: absolute; margin: 0; padding: 0.5em; list-style: none; background: white; border: 1px solid #ccc; }
+    .menu:hover .menu-items { display: block; }
+    .dropdown-options { display: none; width: 12em; margin: 0; padding: 0; list-style: none; border: 1px solid #ccc; }
+    .dropdown-options.open { display: block; }
+    .dropdown-options li { padding: 0.25em 0.5em; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="menu" id="account-menu">
+      <span>Account</span>
+      <ul class="menu-items">
+        <li><a href="history.html">Order history</a></li>
+        <li><a href="#">Settings</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <h1>Order a Chair</h1>
+
+  <form id="order-form">
+    <p><label for="name">Name</label> <input id="name" type="text"></p>
+    <p><label for="quantity">Quantity</label> <input id="quantity" type="number" value="1"></p>
+    <p>
+      <label for="delivery">Delivery</label>
+      <select id="delivery">
+        <option>Standard</option>
+        <option>Express</option>
+      </select>
+    </p>
+    <p><input id="gift" type="checkbox"> <label for="gift">Gift wrap</label></p>
+    <div>
+      Colour
+      <button type="button" id="colour">Choose a colour</button>
+      <ul class="dropdown-options" id="colour-options">
+        <li data-value="black">Black</li>
+        <li data-value="white">White</li>
+        <li data-value="oak">Oak</li>
+      </ul>
+    </div>
+    <p><button type="submit" id="place-order">Place order</button></p>
+  </form>
+
+  <p id="summary"></p>
+
+  <script>
+    const colourButton = document.getElementById("colour");
+    const colourOptions = document.getElementById("colour-options");
+
+    colourButton.addEventListener("click", () => colourOptions.classList.toggle("open"));
+    colourOptions.querySelectorAll("li").forEach(option => {
+      option.addEventListener("click", () => {
+        colourButton.textContent = option.textContent;
+        colourOptions.classList.remove("open");
+      });
+    });
+
+    document.getElementById("order-form").addEventListener("submit", event => {
+      event.preventDefault();
+      const name = document.getElementById("name").value;
+      const quantity = document.getElementById("quantity").value;
+      const delivery = document.getElementById("delivery").value;
+      const gift = document.getElementById("gift").checked ? "gift wrapped" : "no gift wrap";
+      document.getElementById("summary").textContent =
+        `Order placed for ${name}: ${quantity} chairs, ${delivery} delivery, ${gift}.`;
+    });
+  </script>
+</body>
+</html>

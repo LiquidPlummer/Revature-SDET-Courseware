@@ -1,0 +1,14 @@
+# Editor and tooling
+.metals/
+.vscode/
+
+# Planning and source material
+/Blueprint.md
+/outline.md
+/Eric's SDET Projects/
+/curriculum screenshots/
+/old labs/
+Exercises.md
+
+# Instructor-only material, at any depth
+[Ii]nstructor/

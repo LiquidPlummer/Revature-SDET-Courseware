@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Catalog - Practice Shop</title>
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="#">Catalog</a></li>
+      <li><a href="#">Cart</a></li>
+      <li><a href="#">Account</a></li>
+    </ul>
+  </nav>
+
+  <h1>Catalog</h1>
+
+  <form>
+    <input id="search" name="q" type="text" placeholder="Search products">
+    <button type="submit">Search</button>
+  </form>
+
+  <table id="products">
+    <thead>
+      <tr><th>Name</th><th>Price</th><th>Stock</th><th></th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Desk</td><td>120</td><td>In stock</td><td><button>Add to cart</button></td></tr>
+      <tr><td>Desk Lamp</td><td>30</td><td>Out of stock</td><td><button disabled>Add to cart</button></td></tr>
+      <tr><td>Chair</td><td>45</td><td>In stock</td><td><button>Add to cart</button></td></tr>
+      <tr><td>Bookshelf</td><td>80</td><td>In stock</td><td><button>Add to cart</button></td></tr>
+    </tbody>
+  </table>
+
+  <footer>
+    <input name="email" type="email" placeholder="Email for our newsletter">
+    <button>Subscribe</button>
+  </footer>
+</body>
+</html>

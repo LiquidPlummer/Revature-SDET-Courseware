@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Delivery - Practice Shop</title>
+</head>
+<body>
+  <h1>Delivery</h1>
+
+  <button id="check">Check delivery date</button>
+  <div id="result"></div>
+  <button id="confirm" disabled>Confirm delivery</button>
+  <p id="status"></p>
+
+  <script>
+    // The delivery date takes two seconds to arrive, as if it came from a slow server.
+    document.getElementById("check").addEventListener("click", () => {
+      setTimeout(() => {
+        const estimate = document.createElement("p");
+        estimate.id = "estimate";
+        estimate.textContent = "Arrives in 3 days";
+        document.getElementById("result").appendChild(estimate);
+        document.getElementById("confirm").disabled = false;
+      }, 2000);
+    });
+
+    document.getElementById("confirm").addEventListener("click", () => {
+      document.getElementById("status").textContent = "Delivery confirmed";
+    });
+  </script>
+</body>
+</html>

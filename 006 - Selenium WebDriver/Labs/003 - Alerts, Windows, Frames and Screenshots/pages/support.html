@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Support chat</title>
+</head>
+<body>
+  <h1>Support chat</h1>
+  <input id="question" type="text" placeholder="Ask us anything">
+  <button id="send">Send</button>
+  <p id="reply"></p>
+
+  <script>
+    document.getElementById("send").addEventListener("click", () => {
+      const question = document.getElementById("question").value;
+      document.getElementById("reply").textContent = `We received your question: ${question}`;
+    });
+  </script>
+</body>
+</html>

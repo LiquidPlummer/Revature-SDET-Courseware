@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Order - Practice Shop</title>
+</head>
+<body>
+  <h1>Order a Chair</h1>
+
+  <form id="order-form">
+    <p><label for="name">Name</label> <input id="name" type="text"></p>
+    <p><label for="quantity">Quantity</label> <input id="quantity" type="number" value="1"></p>
+    <p>
+      <label for="delivery">Delivery</label>
+      <select id="delivery">
+        <option>Standard</option>
+        <option>Express</option>
+      </select>
+    </p>
+    <p><input id="gift" type="checkbox"> <label for="gift">Gift wrap</label></p>
+    <p><button type="submit">Place order</button></p>
+  </form>
+
+  <p role="status" id="summary"></p>
+
+  <script>
+    document.getElementById("order-form").addEventListener("submit", event => {
+      event.preventDefault();
+      const name = document.getElementById("name").value;
+      const quantity = document.getElementById("quantity").value;
+      const delivery = document.getElementById("delivery").value;
+      const gift = document.getElementById("gift").checked ? "gift wrapped" : "no gift wrap";
+      document.getElementById("summary").textContent =
+        `Order placed for ${name}: ${quantity} chairs, ${delivery} delivery, ${gift}.`;
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sign in - Practice Shop</title>
+</head>
+<body>
+  <h1>Sign in</h1>
+
+  <form id="login-form">
+    <p><label for="username">Username</label> <input id="username" type="text"></p>
+    <p><label for="password">Password</label> <input id="password" type="password"></p>
+    <p><button type="submit" id="sign-in">Sign in</button></p>
+  </form>
+  <p id="error"></p>
+
+  <script>
+    document.getElementById("login-form").addEventListener("submit", event => {
+      event.preventDefault();
+      const username = document.getElementById("username").value;
+      const password = document.getElementById("password").value;
+      const error = document.getElementById("error");
+      if (username === "" || password === "") {
+        error.textContent = "Enter a username and password.";
+      } else if (username === "tester" && password === "secret123") {
+        window.location.href = "account.html";
+      } else {
+        error.textContent = "Wrong username or password.";
+      }
+    });
+  </script>
+</body>
+</html>
