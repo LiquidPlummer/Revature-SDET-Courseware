@@ -309,7 +309,7 @@ We found elements four ways. An id or a name is the simplest locator when the el
 
 ## Exercise 5 - Locating Elements with XPath
 
-**XPath** is another way to describe elements, and it can do two things CSS selectors can't: match an element by its text, and move from one element to a related one, such as the next cell in the same row. A **relative** XPath starts with `//`, which means "anywhere in the page", so it doesn't depend on the full path down from the top of the document.
+**XPath** is another way to describe elements. Unlike a CSS selector, it can match an element by its text, and from there it can move to a related element, such as the next cell in the same row. A **relative** XPath starts with `//`, which means "anywhere in the page", so it doesn't depend on the full path down from the top of the document.
 
 1. Each product's price sits in the cell after its name, and the cells have no attributes to tell them apart. We'll find the Chair's price by starting from its name. Let's add this test at the end of the class:
 

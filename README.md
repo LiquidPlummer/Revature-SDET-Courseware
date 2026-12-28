@@ -2,6 +2,10 @@
 
 Notes, review questions and hands-on labs for each unit of the SDET curriculum.
 
+## Capstone Project
+
+In the three-week [Capstone Project](Capstone%20Project/README.md), the whole cohort works as one team to build a test suite for the Planetarium application. In the first sprint we test the running application from the outside. In the second we get the source code and test the API, service and database layers underneath.
+
 ## Units
 
 1. [Testing Foundations](#unit-1-testing-foundations)
@@ -89,6 +93,12 @@ Notes, review questions and hands-on labs for each unit of the SDET curriculum.
 
 ## Unit 5: API Testing
 
+### Notes
+
+1. [API Testing and Common Defects](005%20-%20API%20Testing/Notes/001%20-%20API%20Testing%20and%20Common%20Defects.md)
+2. [Bruno Requests, Scripts and Environments](005%20-%20API%20Testing/Notes/002%20-%20Bruno%20Requests,%20Scripts%20and%20Environments.md)
+3. [API Test Automation with REST Assured](005%20-%20API%20Testing/Notes/003%20-%20API%20Test%20Automation%20with%20REST%20Assured.md)
+
 ### Labs
 
 1. [API Testing with Bruno](005%20-%20API%20Testing/Labs/001%20-%20API%20Testing%20with%20Bruno/README.md)
@@ -99,6 +109,17 @@ Notes, review questions and hands-on labs for each unit of the SDET curriculum.
 - [Review Questions](005%20-%20API%20Testing/Review%20Questions.md)
 
 ## Unit 6: Selenium WebDriver
+
+### Notes
+
+1. [WebDriver Architecture and Browser Setup](006%20-%20Selenium%20WebDriver/Notes/001%20-%20WebDriver%20Architecture%20and%20Browser%20Setup.md)
+2. [Navigation, Locators and CSS Selectors](006%20-%20Selenium%20WebDriver/Notes/002%20-%20Navigation,%20Locators%20and%20CSS%20Selectors.md)
+3. [XPath](006%20-%20Selenium%20WebDriver/Notes/003%20-%20XPath.md)
+4. [Element Interaction and the Actions API](006%20-%20Selenium%20WebDriver/Notes/004%20-%20Element%20Interaction%20and%20the%20Actions%20API.md)
+5. [Waits and Synchronization](006%20-%20Selenium%20WebDriver/Notes/005%20-%20Waits%20and%20Synchronization.md)
+6. [Alerts, Windows, Frames and Screenshots](006%20-%20Selenium%20WebDriver/Notes/006%20-%20Alerts,%20Windows,%20Frames%20and%20Screenshots.md)
+7. [Page Object Model](006%20-%20Selenium%20WebDriver/Notes/007%20-%20Page%20Object%20Model.md)
+8. [Selenium IDE and Grid](006%20-%20Selenium%20WebDriver/Notes/008%20-%20Selenium%20IDE%20and%20Grid.md)
 
 ### Labs
 
@@ -113,6 +134,14 @@ Notes, review questions and hands-on labs for each unit of the SDET curriculum.
 
 ## Unit 7: Behavior-Driven Development with Cucumber
 
+### Notes
+
+1. [BDD, User Stories and Acceptance Criteria](007%20-%20Behavior-Driven%20Development%20with%20Cucumber/Notes/001%20-%20BDD,%20User%20Stories%20and%20Acceptance%20Criteria.md)
+2. [Features, Scenarios and Step Definitions](007%20-%20Behavior-Driven%20Development%20with%20Cucumber/Notes/002%20-%20Features,%20Scenarios%20and%20Step%20Definitions.md)
+3. [Scenario Outlines, Backgrounds and Rules](007%20-%20Behavior-Driven%20Development%20with%20Cucumber/Notes/003%20-%20Scenario%20Outlines,%20Backgrounds%20and%20Rules.md)
+4. [Hooks, Tags and Shared State](007%20-%20Behavior-Driven%20Development%20with%20Cucumber/Notes/004%20-%20Hooks,%20Tags%20and%20Shared%20State.md)
+5. [Test Execution and Reporting](007%20-%20Behavior-Driven%20Development%20with%20Cucumber/Notes/005%20-%20Test%20Execution%20and%20Reporting.md)
+
 ### Labs
 
 1. [Features and Step Definitions](007%20-%20Behavior-Driven%20Development%20with%20Cucumber/Labs/001%20-%20Features%20and%20Step%20Definitions/README.md)
@@ -123,6 +152,14 @@ Notes, review questions and hands-on labs for each unit of the SDET curriculum.
 - [Review Questions](007%20-%20Behavior-Driven%20Development%20with%20Cucumber/Review%20Questions.md)
 
 ## Unit 8: Playwright with TypeScript
+
+### Notes
+
+1. [Playwright Architecture and Setup](008%20-%20Playwright%20with%20TypeScript/Notes/001%20-%20Playwright%20Architecture%20and%20Setup.md)
+2. [Locators, Actions and Assertions](008%20-%20Playwright%20with%20TypeScript/Notes/002%20-%20Locators,%20Actions%20and%20Assertions.md)
+3. [Fixtures](008%20-%20Playwright%20with%20TypeScript/Notes/003%20-%20Fixtures.md)
+4. [Recording, Tracing and Debugging](008%20-%20Playwright%20with%20TypeScript/Notes/004%20-%20Recording,%20Tracing%20and%20Debugging.md)
+5. [Visual Testing](008%20-%20Playwright%20with%20TypeScript/Notes/005%20-%20Visual%20Testing.md)
 
 ### Labs
 
@@ -135,11 +172,22 @@ Notes, review questions and hands-on labs for each unit of the SDET curriculum.
 
 ## Unit 9: Robot Framework
 
+### Notes
+
+1. [Robot Framework and Keyword-Driven Testing](009%20-%20Robot%20Framework/Notes/001%20-%20Robot%20Framework%20and%20Keyword-Driven%20Testing.md)
+
 ### Review
 
 - [Review Questions](009%20-%20Robot%20Framework/Review%20Questions.md)
 
 ## Unit 10: AI-Assisted Testing
+
+### Notes
+
+1. [Prompting for Test Work](010%20-%20AI-Assisted%20Testing/Notes/001%20-%20Prompting%20for%20Test%20Work.md)
+2. [GitHub Copilot Context and Instructions](010%20-%20AI-Assisted%20Testing/Notes/002%20-%20GitHub%20Copilot%20Context%20and%20Instructions.md)
+3. [AI Agents and Agent Mode](010%20-%20AI-Assisted%20Testing/Notes/003%20-%20AI%20Agents%20and%20Agent%20Mode.md)
+4. [Reviewing and Refactoring AI-Generated Tests](010%20-%20AI-Assisted%20Testing/Notes/004%20-%20Reviewing%20and%20Refactoring%20AI-Generated%20Tests.md)
 
 ### Labs
 
@@ -150,6 +198,12 @@ Notes, review questions and hands-on labs for each unit of the SDET curriculum.
 - [Review Questions](010%20-%20AI-Assisted%20Testing/Review%20Questions.md)
 
 ## Unit 11: Testing AI Systems
+
+### Notes
+
+1. [Evaluating Non-Deterministic Systems](011%20-%20Testing%20AI%20Systems/Notes/001%20-%20Evaluating%20Non-Deterministic%20Systems.md)
+2. [Bias and Fairness Testing](011%20-%20Testing%20AI%20Systems/Notes/002%20-%20Bias%20and%20Fairness%20Testing.md)
+3. [Robustness and Red Team Testing](011%20-%20Testing%20AI%20Systems/Notes/003%20-%20Robustness%20and%20Red%20Team%20Testing.md)
 
 ### Review
 

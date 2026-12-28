@@ -1,6 +1,6 @@
 # Capstone Project
 
-The SDET capstone is a three-week project in which the whole cohort, working as one team, builds a test suite for the Planetarium application. The plan and its decisions are in [Brainstorming.md](Brainstorming.md).
+The SDET capstone is a three-week project in which the whole cohort, working as one team, builds a test suite for the Planetarium application.
 
 ## How the Project Runs
 
