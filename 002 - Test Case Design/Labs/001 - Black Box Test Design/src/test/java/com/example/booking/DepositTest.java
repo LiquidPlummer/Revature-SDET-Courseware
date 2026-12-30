@@ -9,14 +9,14 @@ class DepositTest {
 
     // ---- Our values: replace each null with true (deposit required) or false ----
 
-    static final Boolean RULE_1 = null;
-    static final Boolean RULE_2 = null;
-    static final Boolean RULE_3 = null;
-    static final Boolean RULE_4 = null;
-    static final Boolean RULE_5 = null;
-    static final Boolean RULE_6 = null;
-    static final Boolean RULE_7 = null;
-    static final Boolean RULE_8 = null;
+    static final Boolean RULE_1 = false;
+    static final Boolean RULE_2 = true;
+    static final Boolean RULE_3 = false;
+    static final Boolean RULE_4 = true;
+    static final Boolean RULE_5 = false;
+    static final Boolean RULE_6 = true;
+    static final Boolean RULE_7 = false;
+    static final Boolean RULE_8 = false;
 
     // ---- Provided checks: nothing below this line needs to change ----
     // Each check passes the rule's conditions in this order:

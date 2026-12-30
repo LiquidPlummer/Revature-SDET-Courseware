@@ -11,15 +11,15 @@ class PartySizeTest {
     // ---- Our values: replace each null with a whole number ----
 
     // Exercise 1: one party size from each partition
-    static final Integer TOO_FEW_GUESTS = null;
-    static final Integer VALID_SIZE = null;
-    static final Integer TOO_MANY_GUESTS = null;
+    static final Integer TOO_FEW_GUESTS = 1;
+    static final Integer VALID_SIZE = 7;
+    static final Integer TOO_MANY_GUESTS = 13;
 
     // Exercise 2: the boundary values at each edge of the valid range
-    static final Integer LOWER_OUTSIDE = null;
-    static final Integer LOWER_INSIDE = null;
-    static final Integer UPPER_INSIDE = null;
-    static final Integer UPPER_OUTSIDE = null;
+    static final Integer LOWER_OUTSIDE = 1;
+    static final Integer LOWER_INSIDE = 2;
+    static final Integer UPPER_INSIDE = 12;
+    static final Integer UPPER_OUTSIDE = 13;
 
     // ---- Provided checks: nothing below this line needs to change ----
 

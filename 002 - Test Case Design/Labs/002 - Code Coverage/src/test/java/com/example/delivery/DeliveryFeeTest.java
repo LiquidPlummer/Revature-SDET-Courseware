@@ -10,14 +10,14 @@ class DeliveryFeeTest {
     // ---- Our values: replace each null ----
 
     // Exercise 6: one input that runs every statement
-    static final Integer CASE_1_DISTANCE = null;
-    static final Boolean CASE_1_EXPRESS = null;
-    static final Integer CASE_1_EXPECTED_FEE = null;
+    static final Integer CASE_1_DISTANCE = 11;
+    static final Boolean CASE_1_EXPRESS = true;
+    static final Integer CASE_1_EXPECTED_FEE = 16;
 
     // Exercise 7: one more input that takes the branches case 1 missed
-    static final Integer CASE_2_DISTANCE = null;
-    static final Boolean CASE_2_EXPRESS = null;
-    static final Integer CASE_2_EXPECTED_FEE = null;
+    static final Integer CASE_2_DISTANCE = 5;
+    static final Boolean CASE_2_EXPRESS = false;
+    static final Integer CASE_2_EXPECTED_FEE = 5;
 
     // ---- Provided checks: nothing below this line needs to change ----
 
