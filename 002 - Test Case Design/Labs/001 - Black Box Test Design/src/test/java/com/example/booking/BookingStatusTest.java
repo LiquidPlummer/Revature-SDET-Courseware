@@ -14,21 +14,21 @@ class BookingStatusTest {
     // ---- Our values: replace each null with a Cell, such as Cell.SEATED ----
     // Each name is the starting state, then the event.
 
-    static final Cell BOOKED_SEAT = null;
-    static final Cell BOOKED_FINISH = null;
-    static final Cell BOOKED_CANCEL = null;
+    static final Cell BOOKED_SEAT = Cell.SEATED;
+    static final Cell BOOKED_FINISH = Cell.INVALID;
+    static final Cell BOOKED_CANCEL = Cell.CANCELLED;
 
-    static final Cell SEATED_SEAT = null;
-    static final Cell SEATED_FINISH = null;
-    static final Cell SEATED_CANCEL = null;
+    static final Cell SEATED_SEAT = Cell.INVALID;
+    static final Cell SEATED_FINISH = Cell.FINISHED;
+    static final Cell SEATED_CANCEL = Cell.INVALID;
 
-    static final Cell FINISHED_SEAT = null;
-    static final Cell FINISHED_FINISH = null;
-    static final Cell FINISHED_CANCEL = null;
+    static final Cell FINISHED_SEAT = Cell.INVALID;
+    static final Cell FINISHED_FINISH = Cell.INVALID;
+    static final Cell FINISHED_CANCEL = Cell.INVALID;
 
-    static final Cell CANCELLED_SEAT = null;
-    static final Cell CANCELLED_FINISH = null;
-    static final Cell CANCELLED_CANCEL = null;
+    static final Cell CANCELLED_SEAT = Cell.INVALID;
+    static final Cell CANCELLED_FINISH = Cell.INVALID;
+    static final Cell CANCELLED_CANCEL = Cell.INVALID;
 
     // ---- Provided checks: nothing below this line needs to change ----
 
