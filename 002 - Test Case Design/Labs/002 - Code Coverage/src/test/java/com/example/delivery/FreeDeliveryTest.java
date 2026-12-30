@@ -9,17 +9,17 @@ class FreeDeliveryTest {
 
     // ---- Our values: replace each null ----
 
-    static final Integer CASE_1_TOTAL = null;
-    static final Integer CASE_1_DISTANCE = null;
-    static final Boolean CASE_1_EXPECTED = null;
+    static final Integer CASE_1_TOTAL = 50;
+    static final Integer CASE_1_DISTANCE = 8;
+    static final Boolean CASE_1_EXPECTED = false;
 
-    static final Integer CASE_2_TOTAL = null;
-    static final Integer CASE_2_DISTANCE = null;
-    static final Boolean CASE_2_EXPECTED = null;
+    static final Integer CASE_2_TOTAL = 20;
+    static final Integer CASE_2_DISTANCE = 3;
+    static final Boolean CASE_2_EXPECTED = false;
 
-    static final Integer CASE_3_TOTAL = null;
-    static final Integer CASE_3_DISTANCE = null;
-    static final Boolean CASE_3_EXPECTED = null;
+    static final Integer CASE_3_TOTAL = 50;
+    static final Integer CASE_3_DISTANCE = 3;
+    static final Boolean CASE_3_EXPECTED = true;
 
     // ---- Provided checks: nothing below this line needs to change ----
 

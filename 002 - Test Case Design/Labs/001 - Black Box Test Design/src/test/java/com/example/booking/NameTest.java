@@ -11,15 +11,15 @@ class NameTest {
     // ---- Our values: replace each null with a name in double quotes ----
 
     // One name from each partition
-    static final String TOO_SHORT_NAME = null;
-    static final String VALID_NAME = null;
-    static final String TOO_LONG_NAME = null;
+    static final String TOO_SHORT_NAME = "";
+    static final String VALID_NAME = "Ronald";
+    static final String TOO_LONG_NAME = "Ronaldchudchungusmcchudinguschuddingthe3rd";
 
     // The boundary values at each edge of the valid length
-    static final String LOWER_OUTSIDE = null;
-    static final String LOWER_INSIDE = null;
-    static final String UPPER_INSIDE = null;
-    static final String UPPER_OUTSIDE = null;
+    static final String LOWER_OUTSIDE = "x";
+    static final String LOWER_INSIDE = "xx";
+    static final String UPPER_INSIDE = "xxxxxxxxxxxxxxxxxxxx";
+    static final String UPPER_OUTSIDE = "xxxxxxxxxxxxxxxxxxxxx";
 
     // ---- Provided checks: nothing below this line needs to change ----
 
