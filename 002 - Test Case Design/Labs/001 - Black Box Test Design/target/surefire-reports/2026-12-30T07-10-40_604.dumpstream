@@ -1,0 +1,5 @@
+# Created at 2026-12-30T07:10:40.724
+Boot Manifest-JAR contains absolute paths in classpath 'E:\Coding stuff\Revature Paid Training\Revature-SDET-Capstone\002 - Test Case Design\Labs\001 - Black Box Test Design\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+

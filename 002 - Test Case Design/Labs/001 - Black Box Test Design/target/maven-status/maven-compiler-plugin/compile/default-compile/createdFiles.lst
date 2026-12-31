@@ -1,0 +1,7 @@
+com\example\booking\BookingStatus$Event.class
+com\example\booking\DepositRule.class
+com\example\booking\PartySizeRule.class
+com\example\booking\NameRule.class
+com\example\booking\NameRule$Result.class
+com\example\booking\PartySizeRule$Result.class
+com\example\booking\BookingStatus.class

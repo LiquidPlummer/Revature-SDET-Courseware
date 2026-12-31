@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.example.booking.DepositTest
+-------------------------------------------------------------------------------
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 8, Time elapsed: 0.008 s -- in com.example.booking.DepositTest
