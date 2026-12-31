@@ -2,6 +2,9 @@
 .metals/
 .vscode/
 
+# Maven build output
+target/
+
 # Planning and source material
 /Blueprint.md
 /outline.md
@@ -9,6 +12,7 @@
 /curriculum screenshots/
 /old labs/
 Exercises.md
+GCE Plan.md
 
 # Instructor-only material, at any depth
 [Ii]nstructor/
