@@ -2,27 +2,20 @@ package com.example.shop;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
-import org.junit.jupiter.api.Test;
-
+import org.junit.jupiter.params.ParameterizedTest;
+import org.junit.jupiter.params.provider.CsvSource;
 class DiscountTest {
-
-    @Test
-    void subtotalOf49GetsNoDiscount() {
-        assertEquals(0, Discount.percentFor(49));
+    @ParameterizedTest
+    @CsvSource({
+        "49, 0",
+        "50, 10",
+        "99, 10",
+        "100, 20",
+        "0, 0",
+        "500, 20"
+    })
+    void discountDependsOnSubtotal(int subtotal, int expectedPercent){
+        assertEquals(expectedPercent, Discount.percentFor(subtotal));
     }
 
-    @Test
-    void subtotalOf50Gets10Percent() {
-        assertEquals(10, Discount.percentFor(50));
-    }
-
-    @Test
-    void subtotalOf99Gets10Percent() {
-        assertEquals(10, Discount.percentFor(99));
-    }
-
-    @Test
-    void subtotalOf100Gets20Percent() {
-        assertEquals(20, Discount.percentFor(100));
-    }
 }

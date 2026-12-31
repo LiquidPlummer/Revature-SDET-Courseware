@@ -1,0 +1,9 @@
+classpath:C:\Users\Nate\Programming\Training\Revature-SDET-Courseware\004 - Unit Testing with JUnit and Mockito\Labs\001 - JUnit Fundamentals\target\classes	3:c9e3ddd17ac5f3d9fff04a8c77505f13170408d78ff5ca0db5dda8cdb1824d52
+classpath:C:\Users\Nate\.m2\repository\org\junit\jupiter\junit-jupiter\5.14.5\junit-jupiter-5.14.5.jar	6366:1795778450000
+classpath:C:\Users\Nate\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.14.5\junit-jupiter-api-5.14.5.jar	242472:1795778450000
+classpath:C:\Users\Nate\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar	14304:1795034980342
+classpath:C:\Users\Nate\.m2\repository\org\junit\platform\junit-platform-commons\1.14.5\junit-platform-commons-1.14.5.jar	164358:1795778450000
+classpath:C:\Users\Nate\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar	6806:1795034980463
+classpath:C:\Users\Nate\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.14.5\junit-jupiter-params-5.14.5.jar	663089:1795778450000
+classpath:C:\Users\Nate\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.14.5\junit-jupiter-engine-5.14.5.jar	344439:1795778450000
+classpath:C:\Users\Nate\.m2\repository\org\junit\platform\junit-platform-engine\1.14.5\junit-platform-engine-1.14.5.jar	271764:1795778450000

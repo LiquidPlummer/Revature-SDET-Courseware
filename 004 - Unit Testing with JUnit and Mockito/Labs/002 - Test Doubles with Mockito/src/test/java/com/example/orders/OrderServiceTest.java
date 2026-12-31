@@ -1,5 +1,77 @@
 package com.example.orders;
 
+import static org.junit.jupiter.api.Assertions.assertTrue;
+import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.mockito.Mockito.when;
+import static org.mockito.ArgumentMatchers.anyString;
+import static org.mockito.Mockito.never;
+import static org.mockito.Mockito.verify;
+
+import org.junit.jupiter.api.Test;
+
+import org.junit.jupiter.api.extension.ExtendWith;
+import org.mockito.InjectMocks;
+import org.mockito.Mock;
+import org.mockito.junit.jupiter.MockitoExtension;
+
+@ExtendWith(MockitoExtension.class)
 class OrderServiceTest {
+
+    @Mock
+    private StockRepository stock;
+    @Mock
+    private Notifier notifier;
+    @InjectMocks
+    private OrderService service;
+
+
+    @Test
+    void canFulfilWhenEnoughStock(){
+        //Arrange
+        when(stock.unitsInStock("lamp")).thenReturn(10);
+
+        //Act
+        boolean result = service.canFulfil("lamp", 3);
+
+        //Assert
+        assertTrue(result);
+    }
+
+    @Test
+    void cannotFulfilWhenStockIsUnavailable() {
+        //Arrange
+        when(stock.unitsInStock("lamp"))
+        .thenThrow(new StockUnavailableException("Stock database is down"));
+
+        //Act
+        boolean result = service.canFulfil("lamp", 3);
+
+        //Assert
+        assertFalse(result);
+    }
+
+    @Test
+    void lowStockSendsAnAlert() {
+        //Arrange
+        when(stock.unitsInStock("lamp")).thenReturn(2);
+
+        //Act
+        service.checkStockLevel("lamp");
+
+        //Assert
+        verify(notifier).sendLowStockAlert("lamp");
+    }
+
+    @Test
+    void healthyStockSendsNoAlert() {
+        //Arrange
+        when(stock.unitsInStock("lamp")).thenReturn(20);
+
+        //Act
+        service.checkStockLevel("lamp");
+
+        //Assert
+        verify(notifier, never()).sendLowStockAlert(anyString());
+    }
 
 }

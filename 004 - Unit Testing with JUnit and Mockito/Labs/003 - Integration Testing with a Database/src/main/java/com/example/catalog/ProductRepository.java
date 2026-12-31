@@ -24,7 +24,7 @@ public class ProductRepository {
     }
 
     public Optional<Product> findByName(String name) throws SQLException {
-        String sql = "SELECT name, price FROM products WHERE name = ?";
+        String sql = "SELECT name, price FROM product WHERE name = ?";
         try (PreparedStatement statement = connection.prepareStatement(sql)) {
             statement.setString(1, name);
             try (ResultSet results = statement.executeQuery()) {
