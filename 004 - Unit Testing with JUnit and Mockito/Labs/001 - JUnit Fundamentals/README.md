@@ -37,7 +37,7 @@ Those are the four provided tests in `DiscountTest`. If we see that, the setup w
 
 ## Primer
 
-A **unit test** checks one small piece of code, such as a single class, on its own. **JUnit** is the standard framework for writing unit tests in Java. In this lab we'll practice:
+A **unit test** checks one behavior of a small piece of code, usually by calling a single method. **JUnit** is the standard framework for writing unit tests in Java. In this lab we'll practice:
 
 - writing test methods in **arrange, act, assert** form and running them through **test discovery**, with no `main` method
 - checking results with **assertions**

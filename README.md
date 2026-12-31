@@ -81,6 +81,10 @@ In the three-week [Capstone Project](Capstone%20Project/README.md), the whole co
 6. [Mocking, Stubbing and Verifying with Mockito](004%20-%20Unit%20Testing%20with%20JUnit%20and%20Mockito/Notes/006%20-%20Mocking,%20Stubbing%20and%20Verifying%20with%20Mockito.md)
 7. [Integration Testing with a Database](004%20-%20Unit%20Testing%20with%20JUnit%20and%20Mockito/Notes/007%20-%20Integration%20Testing%20with%20a%20Database.md)
 
+### Guided Coding Examples
+
+1. [Unit Testing a Service Layer](004%20-%20Unit%20Testing%20with%20JUnit%20and%20Mockito/GCEs/001%20-%20Unit%20Testing%20a%20Service%20Layer/README.md)
+
 ### Labs
 
 1. [JUnit Fundamentals](004%20-%20Unit%20Testing%20with%20JUnit%20and%20Mockito/Labs/001%20-%20JUnit%20Fundamentals/README.md)
