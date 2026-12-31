@@ -2,8 +2,13 @@ package com.example.orders;
 
 public class OrderService {
 
-    private final StockRepository stock = new DatabaseStockRepository();
-    private final Notifier notifier = new EmailNotifier();
+    private final StockRepository stock;
+    private final Notifier notifier;
+
+    public OrderService(StockRepository stock, Notifier notifier) {
+        this.stock = stock;
+        this.notifier = notifier;
+    }
 
     public boolean canFulfil(String productId, int quantity) {
         try {
