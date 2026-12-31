@@ -42,7 +42,7 @@ The `pom.xml` loads Mockito as a Java agent when the tests run, which current JD
 
 ## Primer
 
-A unit test checks one class on its own. Most classes depend on others, though, and some of those dependencies can't run in a test: a database that isn't there, or an email service that would send real emails. A **test double** stands in for a real dependency during a test. In this lab we'll practice:
+A unit test checks one behavior of a small piece of code, usually by calling a single method, without slow or outside dependencies. Most classes depend on others, though, and some of those dependencies can't run in a test: a database that isn't there, or an email service that would send real emails. A **test double** stands in for a real dependency during a test. In this lab we'll practice:
 
 - **constructor injection**: passing a class its dependencies, so a test can pass doubles instead
 - writing a **stub** by hand: a double that returns fixed answers

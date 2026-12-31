@@ -4,7 +4,7 @@
 
 A **test level** describes how much of the application is being tested at once. Each level can reveal problems that the others can't.
 
-**Unit testing** checks one small piece of code, such as a single class, separately from the things it depends on. It shows whether the logic inside that piece is right. When a unit test fails, there's very little code to search for the cause.
+**Unit testing** checks one behavior of a small piece of code at a time, usually by calling a single method, separately from the things it depends on. It shows whether the logic inside that piece is right. When a unit test fails, there's very little code to search for the cause.
 
 **Integration testing** checks that pieces work together, such as a class that reads from a real database or two services that exchange data. Each piece can be correct by itself and still fail here. For example, one side might send a date as `03-04-2027` meaning March 4, while the other reads it as April 3.
 
